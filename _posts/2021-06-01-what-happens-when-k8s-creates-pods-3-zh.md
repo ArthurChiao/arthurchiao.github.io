@@ -175,7 +175,7 @@ func (authHandler *unionAuthRequestHandler) AuthenticateRequest(req) (*Response,
 ## 2.3 Admission control
 
 至此，认证和鉴权都通过了。但这还没结束，K8s 中的**<mark>其它组件还需要对请求进行检查</mark>**，
-其中就包括 [admission controllers](https://kubernetes.io/docs/admin/admission-controllers/#what-are-they)。
+其中就包括 [admission controllers](https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/#what-are-they)。
 
 ### 与鉴权的区别
 
